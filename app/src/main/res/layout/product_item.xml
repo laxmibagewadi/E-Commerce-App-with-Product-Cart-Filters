@@ -1,0 +1,105 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="@drawable/product_card_bg"
+    android:elevation="4dp"
+    android:layout_margin="8dp"
+    android:clipToPadding="false"
+    android:clipChildren="false">
+
+    <FrameLayout
+        android:id="@+id/imagelayout"
+        android:layout_width="match_parent"
+        android:layout_height="200dp">
+
+        <ImageView
+            android:id="@+id/productImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerInside"
+            android:src="@drawable/productimage"
+            android:contentDescription="Product Image"/>
+
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/productTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product Title"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#333333"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:paddingTop="8dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="4dp">
+
+        <TextView
+            android:id="@+id/productPrice"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="$99.99"
+            android:textSize="14sp"
+            android:textColor="#388E3C"/>
+
+        <ImageView
+            android:id="@+id/btnAdd"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/add"
+            android:contentDescription="Add to cart"
+            android:scaleType="centerInside"
+            android:padding="6dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/ratingLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="4dp">
+
+        <ImageView
+            android:id="@+id/star1"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/start50"/>
+
+        <ImageView
+            android:id="@+id/star2"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/start50"/>
+
+        <ImageView
+            android:id="@+id/star3"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/start50"/>
+
+        <ImageView
+            android:id="@+id/star4"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/start50"/>
+
+        <ImageView
+            android:id="@+id/star5"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/start50"/>
+    </LinearLayout>
+
+</LinearLayout>
